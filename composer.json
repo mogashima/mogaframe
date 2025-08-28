@@ -1,0 +1,17 @@
+{
+    "name": "mogashima/mogaframe",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Mogashima\\Mogaframe\\Core\\": "core/",
+            "App\\": "app/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Akira Mineshima",
+            "email": "ak.mineshima@gmail.com"
+        }
+    ],
+    "require": {}
+}
